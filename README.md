@@ -44,3 +44,12 @@ see `resolve_theme`.
 The Grok Build attribution for the TUI's box-art renderer stays in
 `../nexus-tui/NOTICE`; Ondine, Monaspace and Noto Emoji are recorded in
 `NOTICE`.
+
+## Part of Nexus
+
+This crate is a component composed by
+[Nexus Prime](https://github.com/nottherealsanta/nexus), which includes it as a
+submodule and wires it into the TUI, Rune and NSH clients. It builds and tests
+standalone with the commands above. The Mermaid compiler test uses a vendored
+copy of `interface/scenarios/mermaid.json` at `tests/mermaid.json`; Prime keeps
+the two in sync.

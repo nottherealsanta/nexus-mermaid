@@ -1,11 +1,15 @@
 //! The shared Mermaid scenario's compiler half. The client tests in
 //! `nexus-tui/tests/scenarios.rs` and `nexus-nsh/scenarios.test.tsx` draw it;
 //! this test keeps the scenario data and the compiler in agreement.
+//!
+//! `tests/mermaid.json` is a vendored copy of
+//! `interface/scenarios/mermaid.json` (owned by `nexus-interface`) so this crate
+//! builds standalone; keep the two in sync.
 #![cfg(feature = "svg")]
 
 use nexus_mermaid::svg::{self, Error, Options};
 
-const SCENARIO: &str = include_str!("../../interface/scenarios/mermaid.json");
+const SCENARIO: &str = include_str!("mermaid.json");
 
 fn fences(text: &str) -> Vec<(String, String)> {
     let mut out = Vec::new();

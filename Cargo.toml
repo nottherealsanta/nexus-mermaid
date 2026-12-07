@@ -4,6 +4,7 @@ version = "0.10.0"
 edition = "2021"
 description = "Shared Mermaid rendering for Nexus clients: text rows, Ondine SVG and PNG raster"
 license = "UNLICENSED"
+repository = "https://github.com/nottherealsanta/nexus-mermaid"
 publish = false
 # The `svg` feature builds Ondine, which needs Rust 1.97 and edition 2024.
 # Leaving it off keeps the TUI's 1.85 floor; enabling it raises the caller's
